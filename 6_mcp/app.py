@@ -13,5 +13,5 @@ if __name__ == "__main__":
         theme=gr.themes.Default(primary_hue="sky"),
         css=css,
         js=js,
-        inbrowser=True,
+        inbrowser=False,
     )
